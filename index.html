@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>喜鹊谋杀案 — 媒介视角下悬疑叙事的传播策略</title>
+  <meta name="description" content="新媒体作业4：从《喜鹊谋杀案》看悬疑叙事的跨媒介传播策略">
+  <meta name="author" content="新媒体作业4">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Start Screen / Presentation Launcher -->
+  <div class="start-screen" id="startScreen">
+    <div class="start-content">
+      <div class="start-blood-drips">
+        <span class="drip drip-1"></span>
+        <span class="drip drip-2"></span>
+        <span class="drip drip-3"></span>
+        <span class="drip drip-4"></span>
+        <span class="drip drip-5"></span>
+        <span class="drip drip-6"></span>
+        <span class="drip drip-7"></span>
+      </div>
+      <div class="start-text">
+        <p class="start-eyebrow">NEW MEDIA ASSIGNMENT 4</p>
+        <h1 class="start-title">THE MAGPIE <span class="red">MURDERS</span></h1>
+        <p class="start-subtitle">媒介视角下悬疑叙事的传播策略</p>
+        <div class="start-divider"></div>
+        <p class="start-desc">9 页哥特惊悚风格幻灯片 · 全屏放映模式</p>
+      </div>
+      <button class="start-btn" id="startBtn">
+        <span class="btn-icon">▶</span>
+        <span class="btn-text">开始放映</span>
+        <span class="btn-hint">点击进入全屏 PPT 模式</span>
+      </button>
+      <p class="start-tip">提示：放映中按 <kbd>F</kbd> 切换全屏，<kbd>←</kbd> <kbd>→</kbd> 翻页</p>
+      <div class="start-vignette"></div>
+    </div>
+  </div>
+
+  <!-- Navigation dots -->
+  <div class="nav-dots">
+    <div class="nav-dot active" data-slide="0" title="封面"></div>
+    <div class="nav-dot" data-slide="1" title="目录"></div>
+    <div class="nav-dot" data-slide="2" title="案件档案"></div>
+    <div class="nav-dot" data-slide="3" title="文本诡计"></div>
+    <div class="nav-dot" data-slide="4" title="媒介转译"></div>
+    <div class="nav-dot" data-slide="5" title="传播密码"></div>
+    <div class="nav-dot" data-slide="6" title="案例拆解"></div>
+    <div class="nav-dot" data-slide="7" title="推理总结"></div>
+    <div class="nav-dot" data-slide="8" title="结尾"></div>
+  </div>
+
+  <!-- Progress bar -->
+  <div class="progress-bar">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Slide counter -->
+  <div class="slide-counter">
+    <span id="currentSlide">01</span> / <span id="totalSlides">09</span>
+  </div>
+
+  <!-- Slides container -->
+  <div class="slides-container" id="slidesContainer">
+
+    <!-- Slide 1: Cover -->
+    <section class="slide active" data-slide="0">
+      <div class="slide-inner">
+        <div class="blood-drips top">
+          <span class="drip drip-1"></span>
+          <span class="drip drip-2"></span>
+          <span class="drip drip-3"></span>
+          <span class="drip drip-4"></span>
+          <span class="drip drip-5"></span>
+          <span class="drip drip-6"></span>
+          <span class="drip drip-7"></span>
+        </div>
+        
+        <div class="cover-content">
+          <div class="cover-text">
+            <h1 class="display-title">THE MAGPIE</h1>
+            <h1 class="display-title red">MURDERS</h1>
+            <div class="title-divider"></div>
+            <p class="subtitle">媒介视角下悬疑叙事的传播策略</p>
+            <p class="tagline">"I don't know who you are. I don't know what you want..."</p>
+          </div>
+          <div class="cover-crow">
+            <img src="images/P01_cover.png" alt="The Magpie Murders" class="cover-preview">
+          </div>
+        </div>
+        
+        <div class="cover-footer">
+          <div class="footer-line"></div>
+          <p class="footer-text">NEW MEDIA ASSIGNMENT 4 &nbsp;·&nbsp; 2026.12</p>
+          <div class="footer-line"></div>
+        </div>
+
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 2: TOC -->
+    <section class="slide" data-slide="1">
+      <div class="slide-inner">
+        <div class="blood-drips top subtle">
+          <span class="drip drip-1"></span>
+          <span class="drip drip-3"></span>
+          <span class="drip drip-5"></span>
+          <span class="drip drip-7"></span>
+        </div>
+
+        <div class="page-header">
+          <p class="section-label">CONTENTS · 目录</p>
+          <div class="header-line"></div>
+          <h2 class="page-title">Contents</h2>
+          <p class="page-subtitle">目 录</p>
+        </div>
+
+        <div class="toc-container">
+          <div class="toc-item">
+            <span class="toc-num">I.</span>
+            <div class="toc-text">
+              <h3>案件档案</h3>
+              <p>Case File · 《喜鹊谋杀案》是什么</p>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">II.</span>
+            <div class="toc-text">
+              <h3>文本诡计</h3>
+              <p>How It Works · 悬疑叙事的内在机制</p>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">III.</span>
+            <div class="toc-text">
+              <h3>媒介转译</h3>
+              <p>Across Media · 从纸书到屏幕的叙事变形</p>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">IV.</span>
+            <div class="toc-text">
+              <h3>传播密码</h3>
+              <p>Why Viral · 悬疑为何自带传播力</p>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">V.</span>
+            <div class="toc-text">
+              <h3>推理总结</h3>
+              <p>Key Insights · 对新媒体创作的启示</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="blood-splatter corner-br"></div>
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Case File -->
+    <section class="slide" data-slide="2">
+      <div class="slide-inner">
+        <div class="blood-drips top subtle">
+          <span class="drip drip-2"></span>
+          <span class="drip drip-4"></span>
+          <span class="drip drip-6"></span>
+        </div>
+
+        <div class="page-header">
+          <p class="section-label">I. Case File</p>
+          <div class="header-line"></div>
+          <h2 class="page-title">案件档案</h2>
+          <p class="page-subtitle">《喜鹊谋杀案》是什么</p>
+        </div>
+
+        <div class="two-column">
+          <div class="card gothic-card">
+            <div class="card-accent"></div>
+            <div class="card-header">
+              <h3>ORIGINAL NOVEL</h3>
+              <p>小说原作</p>
+            </div>
+            <div class="card-body">
+              <p class="big-year">2016</p>
+              <div class="book-icon">
+                <div class="book-cover">
+                  <span class="book-title">MAGPIE</span>
+                  <span class="book-sub">Murders</span>
+                </div>
+              </div>
+              <ul class="card-list">
+                <li>作者：安东尼·霍洛维茨</li>
+                <li>致敬阿加莎·克里斯蒂</li>
+                <li>核心：书中书·案中案·双层嵌套</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="connector">
+            <div class="connector-circle">?</div>
+          </div>
+
+          <div class="card gothic-card">
+            <div class="card-accent"></div>
+            <div class="card-header">
+              <h3>TV ADAPTATION</h3>
+              <p>剧集改编</p>
+            </div>
+            <div class="card-body">
+              <p class="big-year">2022</p>
+              <div class="tv-icon">
+                <div class="tv-screen">
+                  <div class="tv-eye">
+                    <div class="pupil"></div>
+                  </div>
+                </div>
+                <div class="tv-stand"></div>
+              </div>
+              <ul class="card-list">
+                <li>出品：BritBox / AMC</li>
+                <li>口碑爆棚，悬疑剧天花板</li>
+                <li>影像化呈现双层叙事</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Text Tricks -->
+    <section class="slide" data-slide="3">
+      <div class="slide-inner">
+        <div class="blood-drips top subtle">
+          <span class="drip drip-1"></span>
+          <span class="drip drip-3"></span>
+          <span class="drip drip-5"></span>
+          <span class="drip drip-7"></span>
+        </div>
+
+        <div class="page-header">
+          <p class="section-label">II. How It Works</p>
+          <div class="header-line"></div>
+          <h2 class="page-title">文本诡计</h2>
+          <p class="page-subtitle">悬疑叙事的内在机制</p>
+        </div>
+
+        <div class="four-grid">
+          <div class="card grid-card">
+            <div class="card-accent"></div>
+            <h4 class="card-en-title">Information Gap</h4>
+            <h3 class="card-cn-title">信息差原理</h3>
+            <p class="card-desc">作者知道答案 → 读者/观众不知道 → 形成"认知缺口" → 驱动好奇心</p>
+          </div>
+          <div class="card grid-card">
+            <div class="card-accent"></div>
+            <h4 class="card-en-title">Red Herring</h4>
+            <h3 class="card-cn-title">红鲱鱼效应</h3>
+            <p class="card-desc">故意放出误导线索，让观众猜错 → 增强反转快感和意外感</p>
+          </div>
+          <div class="card grid-card">
+            <div class="card-accent"></div>
+            <h4 class="card-en-title">Unreliable Narrator</h4>
+            <h3 class="card-cn-title">叙事不可靠</h3>
+            <p class="card-desc">叙述者可能在撒谎，读者要自行判断真假 → 深度参与推理</p>
+          </div>
+          <div class="card grid-card">
+            <div class="card-accent"></div>
+            <h4 class="card-en-title">Narrative Closure</h4>
+            <h3 class="card-cn-title">闭环满足感</h3>
+            <p class="card-desc">所有线索在结尾收束，"原来是这样"的爽感 → 核心回报机制</p>
+          </div>
+        </div>
+
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 5: Media Translation -->
+    <section class="slide" data-slide="4">
+      <div class="slide-inner">
+        <div class="blood-drips top subtle">
+          <span class="drip drip-2"></span>
+          <span class="drip drip-5"></span>
+          <span class="drip drip-7"></span>
+        </div>
+
+        <div class="page-header">
+          <p class="section-label">III. Across Media</p>
+          <div class="header-line"></div>
+          <h2 class="page-title">媒介转译</h2>
+          <p class="page-subtitle">从纸书到屏幕的叙事变形</p>
+        </div>
+
+        <div class="three-panel">
+          <div class="panel gothic-panel">
+            <div class="panel-arch"></div>
+            <h4 class="panel-title">BOOK</h4>
+            <p class="panel-sub">纸书媒介</p>
+            <div class="panel-divider"></div>
+            <h3 class="panel-feature">文字留白</h3>
+            <div class="panel-icon book-icon-panel"></div>
+            <ul class="panel-list">
+              <li>文字描写 + 读者想象</li>
+              <li>翻页节奏由读者控制</li>
+              <li>悬念"藏在段落里"</li>
+            </ul>
+          </div>
+
+          <div class="panel-arrow">
+            <div class="arrow-circle">→</div>
+          </div>
+
+          <div class="panel gothic-panel">
+            <div class="panel-arch"></div>
+            <h4 class="panel-title">SCREEN</h4>
+            <p class="panel-sub">剧集媒介</p>
+            <div class="panel-divider"></div>
+            <h3 class="panel-feature">光影剪辑</h3>
+            <div class="panel-icon screen-icon-panel">
+              <div class="eye-icon">
+                <div class="eye-pupil"></div>
+              </div>
+            </div>
+            <ul class="panel-list">
+              <li>画面构图 + 光影 + BGM</li>
+              <li>剪辑节奏控制悬念密度</li>
+              <li>每集结尾必留"钩子"</li>
+            </ul>
+          </div>
+
+          <div class="panel-arrow">
+            <div class="arrow-circle">→</div>
+          </div>
+
+          <div class="panel gothic-panel">
+            <div class="panel-arch"></div>
+            <h4 class="panel-title">SOCIAL</h4>
+            <p class="panel-sub">社交媒介</p>
+            <div class="panel-divider"></div>
+            <h3 class="panel-feature">互动解谜</h3>
+            <div class="panel-icon social-icon-panel">
+              <div class="chat-bubble bubble-1"></div>
+              <div class="chat-bubble bubble-2"></div>
+            </div>
+            <ul class="panel-list">
+              <li>观众发帖推理找彩蛋</li>
+              <li>"全民侦探"二次传播</li>
+              <li>社交平台放大效应</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="conclusion-bar">
+          <p>媒介变了，悬疑的核心没变——都是<span class="highlight">控制信息释放的节奏</span></p>
+        </div>
+
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 6: Why Viral -->
+    <section class="slide" data-slide="5">
+      <div class="slide-inner">
+        <div class="blood-drips top subtle">
+          <span class="drip drip-2"></span>
+          <span class="drip drip-4"></span>
+          <span class="drip drip-6"></span>
+        </div>
+
+        <div class="page-header">
+          <p class="section-label">IV. Why It Goes Viral</p>
+          <div class="header-line"></div>
+          <h2 class="page-title">传播密码</h2>
+          <p class="page-subtitle">悬疑为何自带传播力？</p>
+        </div>
+
+        <div class="center-node">
+          <div class="pulse-ring ring-1"></div>
+          <div class="pulse-ring ring-2"></div>
+          <div class="pulse-core">
+            <span class="core-title">VIRAL</span>
+            <span class="core-sub">悬疑</span>
+          </div>
+        </div>
+
+        <div class="artery-cards">
+          <div class="artery-card top-left">
+            <h4 class="card-en-title">Curiosity Gap</h4>
+            <h3 class="card-cn-title">好奇心缺口</h3>
+            <p class="card-desc">不知道答案会"难受"→必须找到答案才能闭环</p>
+          </div>
+          <div class="artery-card top-right">
+            <h4 class="card-en-title">Social Currency</h4>
+            <h3 class="card-cn-title">社交货币</h3>
+            <p class="card-desc">"我猜到了凶手"是社交资本，可以炫耀</p>
+          </div>
+          <div class="artery-card bottom-left">
+            <h4 class="card-en-title">Co-creation</h4>
+            <h3 class="card-cn-title">共创体验</h3>
+            <p class="card-desc">观众发帖推理、找彩蛋 → 免费二次传播</p>
+          </div>
+          <div class="artery-card bottom-right">
+            <h4 class="card-en-title">Long Tail Effect</h4>
+            <h3 class="card-cn-title">长尾效应</h3>
+            <p class="card-desc">结局后大量"解析/复盘/彩蛋"视频继续传播</p>
+          </div>
+        </div>
+
+        <div class="blood-splatter corner-bl"></div>
+        <div class="blood-splatter corner-br small"></div>
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 7: Case Study -->
+    <section class="slide" data-slide="6">
+      <div class="slide-inner">
+        <div class="blood-drips top subtle">
+          <span class="drip drip-1"></span>
+          <span class="drip drip-3"></span>
+          <span class="drip drip-5"></span>
+          <span class="drip drip-7"></span>
+        </div>
+
+        <div class="page-header">
+          <p class="section-label">V. Case Study</p>
+          <div class="header-line"></div>
+          <h2 class="page-title">案例拆解</h2>
+          <p class="page-subtitle">《喜鹊》的传播打法</p>
+        </div>
+
+        <div class="evidence-board">
+          <div class="evidence-photo">
+            <div class="pin"></div>
+            <h3>2x 双倍悬念</h3>
+            <p>书中书结构，同时追两个案子</p>
+          </div>
+          <div class="evidence-photo">
+            <div class="pin"></div>
+            <h3>致敬经典</h3>
+            <p>阿加莎情怀，推理迷圈层传播</p>
+          </div>
+          <div class="evidence-photo">
+            <div class="pin"></div>
+            <h3>结局反转</h3>
+            <p>真凶出人意料，立刻分享感受</p>
+          </div>
+          <div class="evidence-photo">
+            <div class="pin"></div>
+            <h3>细节彩蛋</h3>
+            <p>二刷发现伏笔，催生解析视频</p>
+          </div>
+          <div class="red-string string-1"></div>
+          <div class="red-string string-2"></div>
+          <div class="red-string string-3"></div>
+        </div>
+
+        <div class="chain-card">
+          <h4 class="chain-en-title">Complete Communication Chain</h4>
+          <h3 class="chain-cn-title">完整传播链路</h3>
+          <div class="chain-divider"></div>
+          <div class="chain-steps">
+            <div class="chain-step">
+              <div class="step-circle">1</div>
+              <span>双层叙事</span>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="chain-step">
+              <div class="step-circle">2</div>
+              <span>情怀触发</span>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="chain-step">
+              <div class="step-circle">3</div>
+              <span>反转引爆</span>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="chain-step">
+              <div class="step-circle">4</div>
+              <span>二刷传播</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 8: Insights -->
+    <section class="slide" data-slide="7">
+      <div class="slide-inner">
+        <div class="blood-drips top subtle">
+          <span class="drip drip-2"></span>
+          <span class="drip drip-4"></span>
+          <span class="drip drip-6"></span>
+        </div>
+
+        <div class="page-header">
+          <p class="section-label">VI. Key Insights</p>
+          <div class="header-line"></div>
+          <h2 class="page-title">推理总结</h2>
+          <p class="page-subtitle">对新媒体创作的五大启示</p>
+        </div>
+
+        <div class="insights-list">
+          <div class="insight-item">
+            <span class="insight-num">i.</span>
+            <div class="insight-content">
+              <h3>制造缺口</h3>
+              <p>不要把信息一次说完 —— 留悬念、留钩子、留白，让受众产生"想知道答案"的冲动</p>
+            </div>
+          </div>
+          <div class="insight-item">
+            <span class="insight-num">ii.</span>
+            <div class="insight-content">
+              <h3>邀请参与</h3>
+              <p>让观众/读者一起"解谜" —— 从被动接收变成主动参与，参与感就是粘性</p>
+            </div>
+          </div>
+          <div class="insight-item highlighted">
+            <span class="insight-num">iii.</span>
+            <div class="insight-content">
+              <h3>设计反转</h3>
+              <p>意料之外、情理之中的反转是最强传播点 —— "被吓到/被震惊"的瞬间让人立刻想分享</p>
+            </div>
+          </div>
+          <div class="insight-item">
+            <span class="insight-num">iv.</span>
+            <div class="insight-content">
+              <h3>埋彩蛋</h3>
+              <p>二刷/重读才能发现的细节 —— 催生"解析/复盘/彩蛋"类二次传播内容</p>
+            </div>
+          </div>
+          <div class="insight-item">
+            <span class="insight-num">v.</span>
+            <div class="insight-content">
+              <h3>借势圈层</h3>
+              <p>找到垂直圈层的"情怀密码" —— 让核心受众主动成为传播者</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="takeaway-bar">
+          <p class="takeaway-label">CORE TAKEAWAY · 核心观点</p>
+          <p class="takeaway-text">悬疑的本质：用<span class="highlight">"未知"</span>驱动探索，用<span class="highlight">"答案"</span>奖励参与</p>
+        </div>
+
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+    <!-- Slide 9: Ending -->
+    <section class="slide" data-slide="8">
+      <div class="slide-inner ending-slide">
+        <div class="blood-drips top">
+          <span class="drip drip-1"></span>
+          <span class="drip drip-2"></span>
+          <span class="drip drip-3"></span>
+          <span class="drip drip-4"></span>
+          <span class="drip drip-5"></span>
+          <span class="drip drip-6"></span>
+          <span class="drip drip-7"></span>
+        </div>
+
+        <div class="ending-content">
+          <div class="ending-text">
+            <p class="ending-eyebrow">THE TRUTH IS</p>
+            <h1 class="ending-title">only one...</h1>
+            <h1 class="ending-title red">but paths are many.</h1>
+            <div class="ending-divider">
+              <span class="div-line"></span>
+              <span class="div-dot"></span>
+              <span class="div-line"></span>
+            </div>
+            <p class="ending-cn-top">真相只有一个</p>
+            <p class="ending-cn-bottom">但传播路径有无数条</p>
+            <p class="ending-quote">
+              在信息过载的时代，"让人想知道答案"<br>
+              本身就是最高级的传播策略
+            </p>
+          </div>
+          <div class="ending-crow">
+            <img src="images/P09_ending.png" alt="Ending" class="ending-preview">
+          </div>
+        </div>
+
+        <div class="qa-section">
+          <div class="qa-line"></div>
+          <p class="qa-text">— Q &amp; A —</p>
+          <div class="qa-line"></div>
+          <p class="qa-sub">感谢聆听 · 欢迎提问</p>
+        </div>
+
+        <div class="ending-footer">
+          <p>新媒体作业4 &nbsp;·&nbsp; 汇报人：XXX &nbsp;·&nbsp; 2026年12月</p>
+          <p class="the-end">— 09 / 09 · THE END —</p>
+        </div>
+
+        <div class="vignette"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Keyboard hint -->
+  <div class="keyboard-hint">
+    <span class="key">←</span> <span class="key">→</span> 切换页面
+    <span class="key">F</span> 全屏
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
